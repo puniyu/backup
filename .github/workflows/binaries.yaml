@@ -25,7 +25,7 @@ jobs:
           fetch-depth: 0 
 
       - name: 设置 rust
-        uses: puniyu/setup-rust@e2873771cc1a9627dd5b14e5cd345fd39abf59c0 # main
+        uses: puniyu/setup-rust@a5f3118361e78d7a21ab26f2e22529945437e617 # main
         with:
           target: ${{ matrix.platform.target }}
           cache: true
@@ -69,7 +69,7 @@ jobs:
           fetch-depth: 0 
 
       - name: 设置 rust
-        uses: puniyu/setup-rust@e2873771cc1a9627dd5b14e5cd345fd39abf59c0 # main
+        uses: puniyu/setup-rust@a5f3118361e78d7a21ab26f2e22529945437e617 # main
         with:
           target: ${{ matrix.platform.target }}
           cache: true
@@ -116,7 +116,7 @@ jobs:
           fetch-depth: 0 
 
       - name: 设置 rust
-        uses: puniyu/setup-rust@e2873771cc1a9627dd5b14e5cd345fd39abf59c0 # main
+        uses: puniyu/setup-rust@a5f3118361e78d7a21ab26f2e22529945437e617 # main
         with:
           target: ${{ matrix.platform.target }}
           cache: true
