@@ -16,7 +16,7 @@ puniyu_core.workspace = true
 puniyu_logger.workspace = true
 puniyu_cooldown.workspace = true
 
-itertools = { version = "0.15.0" }
+itertools = { version = "0.16.0" }
 puniyu_error = { version = "0.8.8", features = ["registry"] }
 
 [dev-dependencies]
